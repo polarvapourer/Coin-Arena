@@ -58,7 +58,7 @@ The program appears in `dist\`.
 
 ## References
 
-Arena Team (2026) Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation. arXiv preprint arXiv:2612.27331. Available at: https://arxiv.org/abs/2612.27331 
+Arena Team, Angelopoulos, A.N., Chang, K.-W., Chiang, W.-L., Corbett-Davies, S., Frick, E., Le, T., Liu, S., Chen, P., Rattana, P., Ion, S., Tan, L., Thorrez, C., Tibshirani, R.J., Aryan, V., Yang, K., Zhang, W. and Zrnic, T. (2026). Agent arena: Large-scale randomized controlled trials for AI evaluation. arXiv. Available at: https://arxiv.org/abs/2612.27331v1 .
 
 ## License
 
