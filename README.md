@@ -40,7 +40,7 @@ python -m unittest discover -s tests -v
 
 ## Download
 
-Windows users can download `CoinArena.exe` from the Releases page. It is not code-signed, so Windows SmartScreen may warn you. Compare the file's SHA256 with the value in the release notes:
+Windows users can [download `Coin_Arena.exe`](https://github.com/polarvapourer/Coin-Arena/releases/download/v1.0.0/Coin_Arena.exe) or view the [latest release](https://github.com/polarvapourer/Coin-Arena/releases/latest). It is not code-signed, so Windows SmartScreen may warn you. Compare the file's SHA256 with the value in the release notes:
 
 ```
 Get-FileHash .\CoinArena.exe -Algorithm SHA256
@@ -62,4 +62,4 @@ Arena Team (2026) Agent Arena: Large-Scale Randomized Controlled Trials for AI E
 
 ## License
 
-MIT. See the LICENSE file.
+MIT. See the [LICENSE](https://github.com/polarvapourer/Coin-Arena/blob/main/LICENSE).
