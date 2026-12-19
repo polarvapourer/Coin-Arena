@@ -1,0 +1,12 @@
+[
+  {"question": "What is the capital of Australia?", "answer": "Canberra"},
+  {"question": "What is 12 multiplied by 12?", "answer": "144"},
+  {"question": "Which planet is closest to the Sun?", "answer": "Mercury"},
+  {"question": "What is the chemical symbol for sodium?", "answer": "Na"},
+  {"question": "In what year did the Second World War end?", "answer": "1945"},
+  {"question": "What is the square root of 81?", "answer": "9"},
+  {"question": "Who wrote the play Romeo and Juliet?", "answer": "William Shakespeare"},
+  {"question": "What is the boiling point of water at sea level in degrees Celsius?", "answer": "100"},
+  {"question": "How many sides does a hexagon have?", "answer": "6"},
+  {"question": "What does CPU stand for?", "answer": "Central Processing Unit"}
+]

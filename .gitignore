@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors
+.idea/
+.vscode/
+
+# Secrets (none used today, kept for the future)
+.env
+
+# Build output
+build/
+dist/
+*.spec
+
+# Generated data and logs
+results/
+*.log
