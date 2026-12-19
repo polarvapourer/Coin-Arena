@@ -56,10 +56,10 @@ python -m PyInstaller --noconfirm --onefile --windowed --name CoinArena --icon a
 
 The program appears in `dist\`.
 
-## Reference
+## References
 
-Arena Team (2026) Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation. arXiv preprint arXiv:2612.27331. Available at: https://arxiv.org/abs/2612.27331 (Accessed: 19 December 2026).
+Arena Team (2026) Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation. arXiv preprint arXiv:2612.27331. Available at: https://arxiv.org/abs/2612.27331 
 
-## Licence
+## License
 
-Choose a licence before publishing. MIT is a common, permissive choice: add a `LICENSE` file with the MIT text and your name as the copyright holder.
+MIT. See the LICENSE file.
